@@ -1,5 +1,63 @@
 [
   {
+    "slug": "chatgpt-vs-google-maps-local-recommendations",
+    "title": "Why ChatGPT and Google Maps Suggest Different Firms",
+    "excerpt": "ChatGPT and Google Maps pull from different data sources and answer different questions, so they name different businesses. Here is how each one builds its list and what you can do to show up in both.",
+    "metaDescription": "Learn why ChatGPT and Google Maps recommend different local businesses, what data each one reads, and how to get named by both so more customers find you.",
+    "tags": [
+      "answer engine optimization",
+      "local SEO",
+      "ChatGPT recommendations",
+      "Google Maps ranking",
+      "AI search"
+    ],
+    "cluster": "AI Search & Answer Engine Optimization",
+    "clusterKey": "aeo-geo",
+    "angle": "why ChatGPT and Google Maps return different local recommendations",
+    "iso": "2026-11-28",
+    "prettyDate": "November 28, 2026",
+    "readMinutes": 7,
+    "faq": [
+      {
+        "q": "Why does a business rank on Google Maps but never get named by ChatGPT?",
+        "a": "A business ranks on Google Maps but gets ignored by ChatGPT when it has a strong local profile but almost no presence in written content across the web. Maps rewards a verified profile, reviews, and proximity, while ChatGPT names businesses that are described in articles, roundups, and detailed web pages. If no one has written about you in plain text, the model has nothing to quote."
+      },
+      {
+        "q": "Why do ChatGPT and Google Maps recommend different local businesses?",
+        "a": "They read different data and answer different questions. Google Maps runs on its local index — Business Profiles, proximity, reviews, and categories — to produce a ranked list of nearby options. ChatGPT draws on patterns in web text or a live web search, so it names businesses that are written about in roundups, directories, and content-rich sites rather than ranking by distance and reviews."
+      }
+    ]
+  },
+  {
+    "slug": "spot-ai-content-no-human-oversight",
+    "title": "How to Spot AI Content Nobody Edited",
+    "excerpt": "AI drafts aren't the problem. Unedited AI drafts published at scale are. Here are the specific tells that separate reviewed content from text a machine produced and nobody read.",
+    "metaDescription": "Learn to spot AI-written content that had no human oversight, with a 12-point checklist and real tells, so you never pay for filler again.",
+    "tags": [
+      "AI content detection",
+      "content quality",
+      "editorial review",
+      "content buying guide",
+      "unedited AI writing"
+    ],
+    "cluster": "Comparisons & Buying Guides",
+    "clusterKey": "buying-guides",
+    "angle": "spotting AI-written content that had no human oversight",
+    "iso": "2026-11-28",
+    "prettyDate": "November 28, 2026",
+    "readMinutes": 7,
+    "faq": [
+      {
+        "q": "How can I tell if an article was written by AI with no editing?",
+        "a": "Read it aloud and verify its three most concrete claims. Reading aloud exposes the flat, same-length paragraphs and repeated hedge phrases. Verifying claims exposes the invented specifics, unedited AI content generates plausible numbers, sources, and local details it had no way to confirm. If the writing sounds smooth but has no verifiable facts, or the facts are wrong, no human reviewed it."
+      },
+      {
+        "q": "Does AI content hurt my search rankings?",
+        "a": "Unedited AI content hurts you, but AI assistance by itself doesn't. Search engines reward helpful, reliable content and penalize thin, unoriginal content regardless of how it's produced. The risk is that a model producing many articles with no oversight creates exactly the repetitive, shallow pattern search engines target. Human review, adding specifics, cutting padding, and verifying claims, is what makes a page worth ranking."
+      }
+    ]
+  },
+  {
     "slug": "flat-monthly-vs-pay-per-word-content-pricing",
     "title": "Flat Monthly Content Pricing vs Pay-Per-Word",
     "excerpt": "Pay-per-word looks cheaper on a spreadsheet and often costs more in practice. Here's how to run the real math and pick the model that fits your cadence.",
