@@ -1,5 +1,63 @@
 [
   {
+    "slug": "glossary-pages-ai-assistants-quote",
+    "title": "How to Build Glossary Pages AI Assistants Quote",
+    "excerpt": "When someone asks an AI assistant to define a term in your industry, the answer comes from somewhere. A well-built glossary page can make that somewhere you — here's the structure that works.",
+    "metaDescription": "Learn how to build glossary pages that AI assistants quote for definitions, so your business becomes the source behind the answer customers read.",
+    "tags": [
+      "glossary pages",
+      "answer engine optimization",
+      "AI search",
+      "definitional content",
+      "content strategy"
+    ],
+    "cluster": "AI Search & Answer Engine Optimization",
+    "clusterKey": "aeo-geo",
+    "angle": "glossary pages as a source AI assistants quote for definitions",
+    "iso": "2026-11-29",
+    "prettyDate": "November 29, 2026",
+    "readMinutes": 7,
+    "faq": [
+      {
+        "q": "Should you build one page per term or one big glossary page?",
+        "a": "Build one page per term for the terms you most want to be quoted on, and group the rest on a single hub page. Standalone pages give your highest-value definitions their own URL and title tag and a better shot at being the quoted source, while a combined page with anchor links is cheaper and fine for supporting vocabulary that rarely converts."
+      },
+      {
+        "q": "Why do AI assistants favor glossary pages for definitions?",
+        "a": "Assistants favor glossary pages because the format matches what a definitional query needs: one page per term, an answer stated in the first sentence, and low ambiguity. That lets the model lift a clean, self-contained definition without extracting it from a long blog post or sales page, which is the path of least resistance it tends to prefer."
+      }
+    ]
+  },
+  {
+    "slug": "choosing-google-business-profile-categories",
+    "title": "How to Pick the Right Google Business Categories",
+    "excerpt": "Your Google Business Profile category is the single biggest lever for which searches you appear in. Here's how to pick the primary and secondary categories that match real customer language.",
+    "metaDescription": "Learn how to choose Google Business Profile categories that match how customers actually search, so your business shows up in the Map Pack for the right terms.",
+    "tags": [
+      "google business profile",
+      "local seo",
+      "gbp categories",
+      "map pack ranking",
+      "local search visibility"
+    ],
+    "cluster": "Local Search Visibility",
+    "clusterKey": "local-seo",
+    "angle": "choosing Google Business Profile categories that match how customers search",
+    "iso": "2026-11-29",
+    "prettyDate": "November 29, 2026",
+    "readMinutes": 7,
+    "faq": [
+      {
+        "q": "How do I find the categories customers actually search?",
+        "a": "Start with the words customers type, not the words you'd use internally, then match those to Google's fixed category list. List your services in customer language, check Google autocomplete for \"[service] near me\" suggestions, look at the primary category of businesses already ranking for your terms, and match those to the closest options in GBP's category field."
+      },
+      {
+        "q": "How many secondary categories should I add to my Google Business Profile?",
+        "a": "Add only categories that reflect services you genuinely provide, and stop when the list stops being accurate — usually three to ten for a multi-service business. There's no bonus for padding the list, and irrelevant categories can signal an unfocused profile while generating leads you can't serve."
+      }
+    ]
+  },
+  {
     "slug": "chatgpt-vs-google-maps-local-recommendations",
     "title": "Why ChatGPT and Google Maps Suggest Different Firms",
     "excerpt": "ChatGPT and Google Maps pull from different data sources and answer different questions, so they name different businesses. Here is how each one builds its list and what you can do to show up in both.",
