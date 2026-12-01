@@ -1,5 +1,63 @@
 [
   {
+    "slug": "when-to-publish-hvac-articles-before-each-season",
+    "title": "When to Publish HVAC Articles Before Each Season",
+    "excerpt": "Heating and cooling searches spike on a predictable schedule. Here's the lead time each article needs and a month-by-month calendar to publish ahead of demand.",
+    "metaDescription": "A publishing calendar for HVAC content that gets heating and cooling articles ranking before demand peaks, so you catch searches instead of chasing them.",
+    "tags": [
+      "hvac content marketing",
+      "seasonal seo",
+      "hvac blog strategy",
+      "content calendar",
+      "local seo"
+    ],
+    "cluster": "Industry Content Playbooks",
+    "clusterKey": "industry-playbooks",
+    "angle": "timing heating and cooling articles to the HVAC season",
+    "iso": "2026-12-01",
+    "prettyDate": "December 1, 2026",
+    "readMinutes": 7,
+    "faq": [
+      {
+        "q": "How far ahead should you publish seasonal HVAC articles?",
+        "a": "Publish seasonal HVAC articles 8 to 12 weeks before the demand peak you're targeting, and start the most competitive topics like replacement and financing guides a full quarter ahead. Simple local queries can rank faster with 4 to 6 weeks of lead time, while topics competing with manufacturer and national sites need more runway. The core idea is that a page rarely ranks the week it's published, so plant before the season rather than during it."
+      },
+      {
+        "q": "When should an HVAC company write furnace content versus AC content?",
+        "a": "Write furnace content in late spring and early summer so it's ranking by the fall heating season, and write AC content in winter so it's ready for summer. It feels backwards to publish furnace articles in June, but a page needs roughly two to three months to get indexed and settle into position, which means you're always writing for the season after the one you're in."
+      }
+    ]
+  },
+  {
+    "slug": "utm-tags-without-breaking-reports",
+    "title": "How to Use UTM Tags Without Breaking Your Reports",
+    "excerpt": "UTM tags are useful on external links and nearly always wrong on internal ones. Here's how to tag content so your traffic numbers stay honest and your channel reports still make sense.",
+    "metaDescription": "Learn how to use UTM tags on content links without inflating sessions or hiding traffic. A plain-English guide to tagging that keeps your analytics accurate.",
+    "tags": [
+      "utm tags",
+      "analytics",
+      "content measurement",
+      "google analytics 4",
+      "campaign tracking"
+    ],
+    "cluster": "Measurement & ROI",
+    "clusterKey": "measurement",
+    "angle": "using UTM tags on content without breaking reports",
+    "iso": "2026-12-01",
+    "prettyDate": "December 1, 2026",
+    "readMinutes": 8,
+    "faq": [
+      {
+        "q": "When should you actually use UTM tags on content?",
+        "a": "Use UTM tags only on links that live outside your website and point into it — email, social posts, paid ads, QR codes, and partner placements. Inside those contexts your analytics can't reliably detect the source, so you supply it. Every link that goes from one page of your own site to another should stay untagged, because tagging internal links resets the session and double-counts visitors."
+      },
+      {
+        "q": "How do you tag the same content in two different emails?",
+        "a": "Keep the same utm_source and utm_medium but change utm_campaign to compare the sends as separate efforts, or vary utm_content if you're testing placements within one campaign. For example, use rooftop-guide-april and rooftop-guide-june as campaign values across two newsletter sends so you can see which pulled more clicks without muddying the channel-level report."
+      }
+    ]
+  },
+  {
     "slug": "outrank-directory-sites-for-your-service",
     "title": "How to Outrank Yelp and Directories for Your Service",
     "excerpt": "Directory sites outrank you because they publish more focused pages than you do. Here is how to beat them on the searches that bring you customers.",
