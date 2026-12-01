@@ -1,5 +1,63 @@
 [
   {
+    "slug": "outrank-directory-sites-for-your-service",
+    "title": "How to Outrank Yelp and Directories for Your Service",
+    "excerpt": "Directory sites outrank you because they publish more focused pages than you do. Here is how to beat them on the searches that bring you customers.",
+    "metaDescription": "Learn how to outrank directory sites like Yelp and Angi for your own service searches, with a page-by-page plan to win local organic traffic.",
+    "tags": [
+      "local SEO",
+      "directory sites",
+      "organic visibility",
+      "service pages",
+      "content strategy"
+    ],
+    "cluster": "Organic Visibility Strategy",
+    "clusterKey": "organic-strategy",
+    "angle": "outranking directory sites for your own service",
+    "iso": "2026-11-30",
+    "prettyDate": "November 30, 2026",
+    "readMinutes": 7,
+    "faq": [
+      {
+        "q": "Can a small business actually outrank Yelp and Angi?",
+        "a": "Yes, a small business can outrank directory sites for specific service-plus-location searches, because those directory pages are shallow by design and you can build something deeper. Directories serve thousands of cities, so they cannot go deep on any one market. You serve one or two, which lets you write the page that actually answers the searcher's question. The head terms like a bare \"plumber\" search are not worth the fight, but specific searches with clear intent are winnable."
+      },
+      {
+        "q": "Why do directory sites outrank my own website?",
+        "a": "Directory sites outrank you because they publish narrow, well-structured pages aimed at exact searches, while most service businesses publish one vague services page. Directories have page volume targeting long-tail queries, internal linking at scale that passes authority around, and fresh signals from reviews and new listings. None of these require outspending them; they require building pages more specific and useful than a generic listing can be."
+      }
+    ]
+  },
+  {
+    "slug": "content-marketing-water-damage-restoration",
+    "title": "Content Marketing for Water Damage Restoration Firms",
+    "excerpt": "Most water damage restoration content ignores how people actually search during a flood. Here's a content plan built around the two moments that drive calls.",
+    "metaDescription": "A practical content marketing plan for water damage restoration companies: what to write, how to rank in your service area, and how to win emergency calls.",
+    "tags": [
+      "water damage restoration marketing",
+      "restoration content marketing",
+      "local SEO restoration",
+      "emergency service content",
+      "restoration lead generation"
+    ],
+    "cluster": "Industry Content Playbooks",
+    "clusterKey": "industry-playbooks",
+    "angle": "content marketing for water damage restoration companies",
+    "iso": "2026-11-30",
+    "prettyDate": "November 30, 2026",
+    "readMinutes": 8,
+    "faq": [
+      {
+        "q": "How do I get my restoration company to show up in Google searches during an emergency?",
+        "a": "Show up during emergencies by building a specific page for each emergency scenario, naming your city and service area in the page body, and stating your response time and availability in plain language in the first two sentences. Combine these pages with a fully filled-out Google Business Profile, consistent name-address-phone information across directories, and genuine reviews that mention specific neighborhoods and problem types. The page-plus-profile combination is what gets you into the map and organic results for '[problem] [city]' searches, where emergency calls come from."
+      },
+      {
+        "q": "What should a water damage restoration blog post actually include?",
+        "a": "A restoration blog post should open with a direct answer to the question in its title, then cover the practical steps, realistic costs or timelines, and when to call a professional, all in the plain words a homeowner would use. Define any industry terms the first time you use them, include a short safety section where relevant, name your service area for local relevance, and end with a clear next step and a phone number. A good post lets a confused homeowner come away in 90 seconds knowing exactly what to do and who to call."
+      }
+    ]
+  },
+  {
     "slug": "glossary-pages-ai-assistants-quote",
     "title": "How to Build Glossary Pages AI Assistants Quote",
     "excerpt": "When someone asks an AI assistant to define a term in your industry, the answer comes from somewhere. A well-built glossary page can make that somewhere you — here's the structure that works.",
