@@ -1,5 +1,63 @@
 [
   {
+    "slug": "one-page-per-intent-vs-catch-all-pages",
+    "title": "One Page Per Intent vs One Big Service Page",
+    "excerpt": "Splitting every keyword into its own page can bury you in thin content. Merging everything into one page can cost you rankings. Here is how to decide which pages to split and which to combine.",
+    "metaDescription": "Learn when to split content by search intent and when a catch-all page wins, with a decision test that stops you creating thin pages that rank for nothing.",
+    "tags": [
+      "search intent",
+      "content strategy",
+      "on-page SEO",
+      "keyword mapping",
+      "local SEO"
+    ],
+    "cluster": "Organic Visibility Strategy",
+    "clusterKey": "organic-strategy",
+    "angle": "one page per search intent versus catch-all pages",
+    "iso": "2026-12-02",
+    "prettyDate": "December 2, 2026",
+    "readMinutes": 8,
+    "faq": [
+      {
+        "q": "How do I know if two keywords need separate pages?",
+        "a": "Search both keywords in an incognito window and compare the top ten results. If the same pages rank for both, combine them into one page. If the ranking pages are clearly different types of content, build separate pages. This reads Google's own judgment about intent instead of guessing."
+      },
+      {
+        "q": "Does splitting pages risk keyword cannibalization?",
+        "a": "Yes, splitting raises cannibalization risk when two pages target the same intent, because Google then has to choose between them and may rank the weaker one. Cannibalization is caused by multiple pages chasing the same intent, not by having many pages. If each page owns a distinct intent, you can have hundreds without conflict. Check Search Console's Performance report to spot queries sending clicks to multiple swapping URLs."
+      }
+    ]
+  },
+  {
+    "slug": "style-sheet-industry-terms-product-names",
+    "title": "Build a Style Sheet for Your Industry Terms",
+    "excerpt": "If two of your articles spell the same product two different ways, you have a style sheet problem. Here is how to build one that writers actually use.",
+    "metaDescription": "A practical guide to building a style sheet for industry terms and product names so every article spells things the same way and reads like you.",
+    "tags": [
+      "content operations",
+      "editorial style guide",
+      "brand consistency",
+      "content production",
+      "terminology management"
+    ],
+    "cluster": "Content Operations",
+    "clusterKey": "operations",
+    "angle": "a style sheet for industry terms and product names",
+    "iso": "2026-12-02",
+    "prettyDate": "December 2, 2026",
+    "readMinutes": 7,
+    "faq": [
+      {
+        "q": "How do I build a style sheet without spending a week on it?",
+        "a": "Start by auditing four recent articles and listing every term you had to think about, which usually produces a working draft in under two hours. Highlight every proper noun and term of art, put the approved form and rejected forms in a two-column table, resolve the conflicts where you spelled something two ways, and add a top line pointing to a default guide like AP for everything not listed."
+      },
+      {
+        "q": "Does a style sheet help with search and AI answers?",
+        "a": "Yes, indirectly but meaningfully, because consistent terminology makes it clearer to search engines and AI tools what each page is about and which exact phrase you want to rank for. Using one spelling across every page reinforces that phrase instead of diluting it, and AI assistants that quote your content reproduce your product names correctly rather than inventing a generic version."
+      }
+    ]
+  },
+  {
     "slug": "when-to-publish-hvac-articles-before-each-season",
     "title": "When to Publish HVAC Articles Before Each Season",
     "excerpt": "Heating and cooling searches spike on a predictable schedule. Here's the lead time each article needs and a month-by-month calendar to publish ahead of demand.",
