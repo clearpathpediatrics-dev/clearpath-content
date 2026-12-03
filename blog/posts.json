@@ -1,5 +1,63 @@
 [
   {
+    "slug": "content-for-post-purchase-questions",
+    "title": "Write Content for the Questions Customers Ask After Buying",
+    "excerpt": "Most businesses stop writing at the sale. The questions that come after the purchase are easier to rank for, cut your support load, and bring customers back. Here's how to find and plan them.",
+    "metaDescription": "Learn how to plan post-purchase content around the questions customers ask after they buy, so you cut support calls and earn repeat work.",
+    "tags": [
+      "post-purchase content",
+      "organic visibility",
+      "content strategy",
+      "customer retention",
+      "search intent"
+    ],
+    "cluster": "Organic Visibility Strategy",
+    "clusterKey": "organic-strategy",
+    "angle": "planning content around the questions that come after a purchase",
+    "iso": "2026-12-03",
+    "prettyDate": "December 3, 2026",
+    "readMinutes": 7,
+    "faq": [
+      {
+        "q": "How do you find what customers ask after they buy from you?",
+        "a": "Start with your support log, because the questions your team already answers by phone are the exact questions people type into search. Have whoever handles calls keep a tally for two to four weeks of every repeat post-purchase question, group them by timeline, then cross-check against search autocomplete using modifiers like 'how long,' 'is it normal,' and 'when can I.' Questions that appear in both your inbox and autocomplete get written first."
+      },
+      {
+        "q": "Should post-purchase help pages try to sell anything?",
+        "a": "No — resist turning a help article into a pitch, because the reader is already a customer and a sales paragraph in a maintenance answer breaks trust. The one exception is end-of-life content, like deciding whether to refinish or replace, where mentioning your services is expected. For everything else the value is indirect but real: you deflect support calls, keep customers on your site, and build the habit that leads to referrals and repeat work."
+      }
+    ]
+  },
+  {
+    "slug": "block-ai-crawlers-ai-visibility-tradeoffs",
+    "title": "If You Block GPTBot, Can ChatGPT Still Cite You?",
+    "excerpt": "Blocking AI crawlers sounds like a clean way to protect your content. It also changes how, and whether, answer engines can recommend you. Here is what actually happens.",
+    "metaDescription": "Blocking AI crawlers like GPTBot has real tradeoffs for AI visibility. Learn what breaks, what still works, and how to decide for your business.",
+    "tags": [
+      "AI crawlers",
+      "GPTBot",
+      "answer engine optimization",
+      "robots.txt",
+      "AI visibility"
+    ],
+    "cluster": "AI Search & Answer Engine Optimization",
+    "clusterKey": "aeo-geo",
+    "angle": "what happens to AI visibility when a site blocks AI crawlers",
+    "iso": "2026-12-03",
+    "prettyDate": "December 3, 2026",
+    "readMinutes": 7,
+    "faq": [
+      {
+        "q": "Does blocking GPTBot remove me from ChatGPT answers?",
+        "a": "No. GPTBot is a training crawler, not the bot that fetches pages when ChatGPT browses the web. Live answers use OAI-SearchBot and ChatGPT-User plus an underlying search index, so you can block training and still be cited in live, browsed responses. The real risk is a blanket rule that also blocks retrieval or normal search crawlers."
+      },
+      {
+        "q": "Will my content get stolen if I don't block AI crawlers?",
+        "a": "Your content can be summarized or paraphrased by AI whether or not you block training crawlers, because existing models are already trained and answer engines can describe a page from its search snippet. Blocking GPTBot only affects future training runs. If something is genuinely proprietary, gate it behind a login rather than relying on a crawler rule."
+      }
+    ]
+  },
+  {
     "slug": "one-page-per-intent-vs-catch-all-pages",
     "title": "One Page Per Intent vs One Big Service Page",
     "excerpt": "Splitting every keyword into its own page can bury you in thin content. Merging everything into one page can cost you rankings. Here is how to decide which pages to split and which to combine.",
