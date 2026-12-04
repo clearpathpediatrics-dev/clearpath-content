@@ -1,5 +1,63 @@
 [
   {
+    "slug": "before-and-after-pages-house-painters",
+    "title": "Before-and-After Pages That Win Painting Jobs",
+    "excerpt": "A before-and-after photo is proof. A before-and-after project page is a searchable asset that answers the exact questions a homeowner types before they call. Here is how to build one that earns both.",
+    "metaDescription": "Learn how house painters turn before-and-after project pages into search traffic and booked estimates, with a repeatable template that ranks for local work.",
+    "tags": [
+      "house painter marketing",
+      "before and after pages",
+      "local SEO for painters",
+      "painting project pages",
+      "contractor content"
+    ],
+    "cluster": "Industry Content Playbooks",
+    "clusterKey": "industry-playbooks",
+    "angle": "marketing house painters with before-and-after project pages",
+    "iso": "2026-12-04",
+    "prettyDate": "December 4, 2026",
+    "readMinutes": 7,
+    "faq": [
+      {
+        "q": "How many before-and-after pages should a painting company publish?",
+        "a": "Aim for one project page per distinct job type you want to be found for, then add two to four new pages a month at a steady cadence. You do not need to document every job, just enough coverage across the services and neighborhoods where you want more work. Within a year that gives you 25 to 45 focused pages instead of one stale gallery."
+      },
+      {
+        "q": "What should go on a single before-and-after project page?",
+        "a": "Each page should have a descriptive title naming the job type and city, a labeled before photo, the problem in plain language, the prep and process steps, the named paint line and color, two or three after photos with one matching a before angle, the location and rough job size, and links to the matching service page. Keep the writing concrete so it builds trust and matches real searches."
+      }
+    ]
+  },
+  {
+    "slug": "cite-sources-earn-ai-citations",
+    "title": "Cite Sources in Your Content to Earn AI Citations",
+    "excerpt": "AI assistants favor content that shows its work. Here's how to cite sources inside your own pages so answer engines quote you instead of someone else.",
+    "metaDescription": "Learn how citing sources inside your own content helps AI assistants trust and quote your pages, with a practical checklist to earn AI citations faster.",
+    "tags": [
+      "AI citations",
+      "answer engine optimization",
+      "content sourcing",
+      "AEO",
+      "editorial standards"
+    ],
+    "cluster": "AI Search & Answer Engine Optimization",
+    "clusterKey": "aeo-geo",
+    "angle": "citing sources inside your own content to earn AI citations",
+    "iso": "2026-12-04",
+    "prettyDate": "December 4, 2026",
+    "readMinutes": 6,
+    "faq": [
+      {
+        "q": "Does citing competitors or other blogs hurt me?",
+        "a": "Citing an outside source does not send your traffic away in any meaningful amount, and linking to authoritative references generally helps your page more than it costs you. A page that links to credible sources looks like a researched resource to readers and to the systems that rank and quote content. Avoid citing a direct competitor's sales page as your authority — link to the neutral primary source the fact came from instead."
+      },
+      {
+        "q": "How many sources should one article have?",
+        "a": "There's no fixed number, but a useful target is one credible source for every major factual claim, which usually puts a 1,200-word article between three and eight citations. Fewer than that on a fact-heavy topic suggests unsupported assertions; many more may mean padding. Match citation density to how many checkable facts the page actually contains."
+      }
+    ]
+  },
+  {
     "slug": "content-for-post-purchase-questions",
     "title": "Write Content for the Questions Customers Ask After Buying",
     "excerpt": "Most businesses stop writing at the sale. The questions that come after the purchase are easier to rank for, cut your support load, and bring customers back. Here's how to find and plan them.",
